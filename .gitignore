@@ -1,0 +1,34 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+ENV/
+
+# Cachés y bytecode de Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Streamlit (configuración y secretos locales)
+.streamlit/
+
+# Variables de entorno y logs
+.env
+.env.*
+*.log
+
+# Editores / IDEs
+.vscode/
+.idea/
+*.swp
+
+# Sistema operativo (Windows / macOS)
+Thumbs.db
+desktop.ini
+.DS_Store
