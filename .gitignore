@@ -28,7 +28,8 @@ htmlcov/
 .idea/
 *.swp
 
-# Sistema operativo (Windows / macOS)
+# Sistema operativo (Windows / macOS) y temporales de Office
 Thumbs.db
 desktop.ini
 .DS_Store
+~$*
